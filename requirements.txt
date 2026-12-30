@@ -1,0 +1,35 @@
+# Core LangChain packages
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+tiktoken
+arxiv<3
+
+# PDF and common document loading
+pypdf
+python-docx
+beautifulsoup4
+
+# Local Hugging Face embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector databases
+langchain-chroma
+chromadb
+faiss-cpu
+
+# LLM provider integrations (install only the providers you plan to use)
+
+langchain-ollama
+langchain-groq
+
+
+# App interface and environment variables
+streamlit
+python-dotenv
+
+# Common data and utility packages
+numpy
+pandas
